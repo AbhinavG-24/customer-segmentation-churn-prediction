@@ -90,8 +90,8 @@ Each segment gets a distinct retention strategy (see [Business Insights](#busine
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/Customer-Churn-Prediction.git
-cd Customer-Churn-Prediction
+git clone https://github.com/your-username/customer-segmentation-churn-prediction.git
+cd customer-segmentation-churn-prediction
 ```
 
 Install dependencies:
@@ -234,6 +234,7 @@ customer-segmentation-churn-prediction/
 ├── app.py                       # Streamlit live-prediction demo
 ├── requirements.txt
 ├── README.md
+├── LICENSE
 ├── .gitignore
 │
 ├── .github/workflows/ci.yml     # CI: smoke-tests the pipeline on every push/PR
@@ -282,10 +283,10 @@ python customer_churn_complete.py --data ci_data.xlsx --output-dir ci_out --no-t
 
 ## Author
 
-**Mishthi Rastogi**
+**Abhinav Garg**
 
 ---
 
 ## License
 
-This project is intended for educational and academic purposes. No `LICENSE` file is currently included — if you plan to reuse this code, consider adding an explicit open-source license (e.g. MIT) to make the terms clear to others.
+This project is licensed under the [MIT License](LICENSE).
