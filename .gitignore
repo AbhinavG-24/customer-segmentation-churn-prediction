@@ -1,0 +1,19 @@
+# Dataset (download separately, see README)
+*.xlsx
+
+# Generated result tables and model artifacts (re-created by running the script)
+feature_importance.csv
+model_comparison.csv
+customer_segments.csv
+*.joblib
+run_summary.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
